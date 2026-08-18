@@ -148,7 +148,7 @@ Lung-Cancer-Detection-and-Classification-from-CT-scans/
 ## ⚙️ Setup
 
 ```bash
-git clone https://github.com/<your-username>/lung-cancer-ct-classification.git
+git clone https://github.com/<your-username>/Lung-Cancer-Detection-and-Classification-from-CT-scans.git
 cd Lung-Cancer-Detection-and-Classification-from-CT-scans
 
 
