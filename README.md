@@ -12,9 +12,7 @@ and a genuine **cross-dataset external evaluation** (train on two Kaggle
 sources, test on a third from a different scanner), followed by
 **EigenCAM explainability** and **TorchScript export** for deployment.
 
-> ⚠️ **Research / educational use only.** This repository is **not** a
-> medical device and must not be used for real clinical diagnosis or
-> treatment decisions. See [Disclaimer](#-disclaimer).
+
 
 ---
 
