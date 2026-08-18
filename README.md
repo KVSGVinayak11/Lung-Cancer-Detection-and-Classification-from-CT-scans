@@ -135,8 +135,6 @@ lay out the data locally or on Kaggle.
 lung-cancer-ct-classification/
 ├── notebooks/
 │   └── lung-cancer-detection-classification-from-ct.ipynb   # end-to-end pipeline
-├── assets/                # generated figures land here when running locally
-├── models/                # exported checkpoints / TorchScript (gitignored)
 ├── docs/
 │   └── DATASET_SETUP.md   # how to obtain & lay out the datasets
 ├── requirements.txt
