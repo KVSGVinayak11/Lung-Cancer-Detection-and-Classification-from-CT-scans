@@ -1,0 +1,43 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data (never commit medical imaging data)
+data/
+datasets/
+*.dcm
+*.npy
+*.npz
+
+# Model weights / large artifacts
+models/*.pth
+models/*.pt
+*.pth
+*.pt
+*.onnx
+*.h5
+
+# Kaggle / working dirs referenced by the notebook
+kaggle/
+merged_dataset/
+yolo_dataset/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & outputs
+*.log
+outputs/
+wandb/
