@@ -208,15 +208,6 @@ model's final convolutional layer to generate class-activation overlays for
 one sample per class, helping sanity-check that the model attends to
 lesion/lung regions rather than scan borders, text, or artifacts.
 
----
-
-## 🩺 Disclaimer
-
-This project is intended for **research and educational purposes only**. It
-is **not** a certified or validated diagnostic tool, has not undergone
-clinical trials or regulatory review, and must not be used to make or
-inform real medical decisions. Always consult a qualified healthcare
-professional for diagnosis and treatment.
 
 ---
 
