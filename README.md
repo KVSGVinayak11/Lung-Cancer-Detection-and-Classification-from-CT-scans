@@ -132,7 +132,7 @@ lay out the data locally or on Kaggle.
 ## 📁 Repository Structure
 
 ```
-lung-cancer-ct-classification/
+Lung-Cancer-Detection-and-Classification-from-CT-scans/
 ├── notebooks/
 │   └── lung-cancer-detection-classification-from-ct.ipynb   # end-to-end pipeline
 ├── docs/
@@ -149,7 +149,8 @@ lung-cancer-ct-classification/
 
 ```bash
 git clone https://github.com/<your-username>/lung-cancer-ct-classification.git
-cd lung-cancer-ct-classification
+cd Lung-Cancer-Detection-and-Classification-from-CT-scans
+
 
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
